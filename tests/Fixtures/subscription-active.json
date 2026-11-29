@@ -1,0 +1,39 @@
+{
+  "object": "subscription",
+  "id": "sub_fixture_active",
+  "customer_id": "CUSTOMER_ID",
+  "original_customer_id": "CUSTOMER_ID",
+  "product_id": "prod_fixture_monthly",
+  "store": "play_store",
+  "environment": "sandbox",
+  "status": "active",
+  "auto_renewal_status": "will_renew",
+  "gives_access": true,
+  "ownership": "purchased",
+  "pending_changes": null,
+  "pending_payment": false,
+  "starts_at": 1795702147488,
+  "current_period_starts_at": 1795703947273,
+  "current_period_ends_at": 4102444800000,
+  "ends_at": null,
+  "store_subscription_identifier": "GPA.0000-0000-0000-00000",
+  "presented_offering_id": "ofrng_fixture",
+  "management_url": "https://play.google.com/store/account/subscriptions",
+  "country": "CM",
+  "entitlements": {
+    "object": "list",
+    "items": [
+      {
+        "created_at": 1795526234643,
+        "display_name": "Premium",
+        "id": "entl_fixture",
+        "lookup_key": "premium",
+        "object": "entitlement",
+        "project_id": "proj_fixture",
+        "state": "active"
+      }
+    ],
+    "next_page": null,
+    "url": "/v2/projects/proj_fixture/subscriptions/sub_fixture_active/entitlements"
+  }
+}

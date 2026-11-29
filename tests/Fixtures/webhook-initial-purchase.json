@@ -1,0 +1,25 @@
+{
+  "api_version": "1.0",
+  "event": {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "type": "INITIAL_PURCHASE",
+    "event_timestamp_ms": 1764172800000,
+    "app_id": "app_fixture",
+    "app_user_id": "CUSTOMER_ID",
+    "original_app_user_id": "$RCAnonymousID:00000000000000000000000000000000",
+    "aliases": ["$RCAnonymousID:00000000000000000000000000000000", "CUSTOMER_ID"],
+    "product_id": "trakli_premium_monthly:monthly",
+    "entitlement_id": null,
+    "entitlement_ids": ["premium"],
+    "period_type": "NORMAL",
+    "purchased_at_ms": 1764172795000,
+    "expiration_at_ms": 1766764795000,
+    "environment": "SANDBOX",
+    "store": "PLAY_STORE",
+    "transaction_id": "GPA.0000-0000-0000-00000",
+    "original_transaction_id": "GPA.0000-0000-0000-00000",
+    "currency": "XAF",
+    "price": 2.99,
+    "price_in_purchased_currency": 1800.0
+  }
+}
